@@ -77,15 +77,15 @@
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=alamzishan576-boop&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=zishan-ansari-ai&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img height="170" src="https://streak-stats.demolab.com?user=alamzishan576-boop&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://streak-stats.demolab.com?user=zishan-ansari-ai&theme=tokyonight&hide_border=true"/>
 
 </p>
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alamzishan576-boop&layout=compact&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zishan-ansari-ai&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </p>
 
@@ -95,7 +95,7 @@
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=alamzishan576-boop&theme=tokyo-night&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=zishan-ansari-ai&theme=tokyo-night&hide_border=true"/>
 
 </p>
 
@@ -105,7 +105,7 @@
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=alamzishan576-boop&theme=algolia&no-frame=true&no-bg=true"/>
+<img src="https://github-profile-trophy.vercel.app/?username=zishan-ansari-ai&theme=algolia&no-frame=true&no-bg=true"/>
 
 </p>
 
@@ -142,7 +142,7 @@
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://github.com/alamzishan576-boop">
+<a href="https://github.com/zishan-ansari-ai">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -158,7 +158,7 @@
 
 <p align="center">
 
-<img src="https://komarev.com/ghpvc/?username=alamzishan576-boop&style=for-the-badge&color=blue"/>
+<img src="https://komarev.com/ghpvc/?username=zishan-ansari-ai&style=for-the-badge&color=blue"/>
 
 </p>
 
